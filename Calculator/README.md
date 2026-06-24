@@ -22,7 +22,7 @@ A simple calculator that performs basic arithmetic operations.
 
 1. Clone the repository.
 2. Navigate to project directory.
-3. Open index.html in browser.
+3. Open calc.html in browser.
 
 ## Usage
 
